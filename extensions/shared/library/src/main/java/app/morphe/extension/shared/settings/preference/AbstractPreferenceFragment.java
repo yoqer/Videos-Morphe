@@ -15,30 +15,39 @@ import static app.morphe.extension.shared.StringRef.str;
 import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.app.Dialog;
-import android.content.ComponentCallbacks2;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.content.res.Configuration;
-import android.net.Uri;
 import android.os.Bundle;
-import android.preference.*;
-import android.text.InputType;
+import android.preference.EditTextPreference;
+import android.preference.ListPreference;
+import android.preference.Preference;
+import android.preference.PreferenceFragment;
+import android.preference.PreferenceGroup;
+import android.preference.PreferenceManager;
+import android.preference.PreferenceScreen;
+import android.preference.SwitchPreference;
 import android.util.Pair;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.inputmethod.InputMethodManager;
-import android.widget.*;
+import android.widget.AdapterView;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.LinearLayout;
+import android.widget.ListView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.lang.ref.WeakReference;
 import java.nio.charset.StandardCharsets;
-import java.text.SimpleDateFormat;
-import java.util.Date;
+import java.text.Collator;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 import java.util.Locale;
 import java.util.Objects;
 import java.util.Scanner;
@@ -50,12 +59,12 @@ import app.morphe.extension.shared.Utils;
 import app.morphe.extension.shared.settings.BaseSettings;
 import app.morphe.extension.shared.settings.BooleanSetting;
 import app.morphe.extension.shared.settings.Setting;
+import app.morphe.extension.shared.settings.SharedSettings;
+import app.morphe.extension.shared.settings.preference.about.MorpheAboutPreference;
 import app.morphe.extension.shared.ui.CustomDialog;
-import app.morphe.extension.shared.ui.Dim;
 
 @SuppressWarnings("deprecation")
 public abstract class AbstractPreferenceFragment extends PreferenceFragment {
-
     private static class DebouncedListView extends ListView {
 
         public DebouncedListView(Context context) {
@@ -83,13 +92,13 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
             AdapterView.OnItemClickListener originalListener) implements AdapterView.OnItemClickListener {
 
         @Override
-        public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
-            if (Utils.isFastClick()) {
-                return; // Ignore fast double click.
+            public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
+                if (Utils.isFastClick()) {
+                    return; // Ignore fast double click.
+                }
+                originalListener.onItemClick(parent, view, position, id);
             }
-            originalListener.onItemClick(parent, view, position, id);
         }
-    }
 
     @Override
     public boolean onPreferenceTreeClick(PreferenceScreen preferenceScreen, Preference preference) {
@@ -108,8 +117,14 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
         return super.onPreferenceTreeClick(preferenceScreen, preference);
     }
 
-    @SuppressLint("StaticFieldLeak")
-    public static AbstractPreferenceFragment instance;
+    // Cached Collator instance with its locale.
+    @Nullable
+    private static Locale cachedCollatorLocale;
+
+    @Nullable
+    private static Collator cachedCollator;
+
+    public static WeakReference<AbstractPreferenceFragment> instance = new WeakReference<>(null);
 
     /**
      * Indicates that if a preference changes,
@@ -134,7 +149,7 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
     @Nullable
     protected static CharSequence restartDialogTitle, restartDialogMessage, restartDialogButtonText, confirmDialogTitle;
 
-    private ComponentCallbacks2 configurationListener;
+    private android.content.ComponentCallbacks2 configurationListener;
     private int currentUiMode = -1;
     private static final int READ_REQUEST_CODE = 42;
     private static final int WRITE_REQUEST_CODE = 43;
@@ -190,13 +205,8 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
      * so all app specific {@link Setting} instances are loaded before this method returns.
      */
     protected void initialize() {
-        // Must use utils modified language context if language override is active.
-        if (!BaseSettings.MORPHE_LANGUAGE.isSetToDefault()) {
-            ResourceUtils.useActivityContextIfAvailable = false;
-        }
-
         String preferenceResourceName;
-        if (BaseSettings.SHOW_MENU_ICONS.get()) {
+        if (SharedSettings.SHOW_MENU_ICONS.get()) {
             preferenceResourceName = Utils.appIsUsingBoldIcons()
                     ? "morphe_prefs_icons_bold"
                     : "morphe_prefs_icons";
@@ -209,7 +219,7 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
         addPreferencesFromResource(identifier);
 
         PreferenceScreen screen = getPreferenceScreen();
-        Utils.sortPreferenceGroups(screen);
+        sortPreferenceGroups(screen);
         Utils.setPreferenceTitlesToMultiLineIfNeeded(screen);
     }
 
@@ -425,6 +435,34 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
     /**
      * Import / Export Subroutines
      */
+    @NonNull
+    private Button createDialogButton(Context context, String text, int marginLeft, int marginRight, View.OnClickListener listener) {
+        int height = (int) android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_DIP, 36f, context.getResources().getDisplayMetrics());
+        int paddingHorizontal = (int) android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_DIP, 16f, context.getResources().getDisplayMetrics());
+        float radius = android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_DIP, 20f, context.getResources().getDisplayMetrics());
+
+        Button btn = new Button(context, null, 0);
+        btn.setText(text);
+        btn.setAllCaps(false);
+        btn.setTextSize(14);
+        btn.setSingleLine(true);
+        btn.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        btn.setGravity(android.view.Gravity.CENTER);
+        btn.setPadding(paddingHorizontal, 0, paddingHorizontal, 0);
+        btn.setTextColor(Utils.isDarkModeEnabled() ? android.graphics.Color.WHITE : android.graphics.Color.BLACK);
+
+        android.graphics.drawable.GradientDrawable bg = new android.graphics.drawable.GradientDrawable();
+        bg.setCornerRadius(radius);
+        bg.setColor(Utils.getCancelOrNeutralButtonBackgroundColor());
+        btn.setBackground(bg);
+
+        LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(0, height, 1.0f);
+        params.setMargins(marginLeft, 0, marginRight, 0);
+        btn.setLayoutParams(params);
+        btn.setOnClickListener(listener);
+
+        return btn;
+    }
     public void showImportExportTextDialog() {
         try {
             Activity context = getActivity();
@@ -437,7 +475,7 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
             Pair<Dialog, LinearLayout> dialogPair = CustomDialog.create(
                     context,
                     str("morphe_pref_import_export_title"), // Title.
-                    null, // No message (EditText replaces it).
+                    null,     // No message (EditText replaces it).
                     currentImportExportEditText, // Pass the EditText.
                     str("morphe_settings_save"), // OK button text.
                     () -> importSettingsText(context, currentImportExportEditText.getText().toString()), // OK button action.
@@ -447,20 +485,12 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
                     true // Dismiss dialog when onNeutralClick.
             );
 
-            final int margin = Dim.dp4;
-
-            Button btnExport = CustomDialog.createButton(context, null, str("morphe_settings_export_file"), this::exportActivity, false, false);
-            Button btnImport = CustomDialog.createButton(context, null, str("morphe_settings_import_file"), this::importActivity, false, false);
-
-            LinearLayout.LayoutParams exportParams = new LinearLayout.LayoutParams(0, Dim.dp36, 1.0f);
-            exportParams.setMargins(0, 0, margin, 0);
-            btnExport.setLayoutParams(exportParams);
-
-            LinearLayout.LayoutParams importParams = new LinearLayout.LayoutParams(0, Dim.dp36, 1.0f);
-            importParams.setMargins(margin, 0, 0, 0);
-            btnImport.setLayoutParams(importParams);
-
             LinearLayout fileButtonsContainer = getLinearLayout(context);
+            int margin = (int) android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_DIP, 4f, context.getResources().getDisplayMetrics());
+
+            Button btnExport = createDialogButton(context, str("morphe_settings_export_file"), 0, margin, v -> exportActivity());
+            Button btnImport = createDialogButton(context, str("morphe_settings_import_file"), margin, 0, v -> importActivity());
+
             fileButtonsContainer.addView(btnExport);
             fileButtonsContainer.addView(btnImport);
 
@@ -475,8 +505,8 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
                     currentImportExportEditText.postDelayed(() -> {
                         if (currentImportExportEditText != null) {
                             currentImportExportEditText.requestFocus();
-                            InputMethodManager imm = (InputMethodManager) context.getSystemService(Context.INPUT_METHOD_SERVICE);
-                            if (imm != null) imm.showSoftInput(currentImportExportEditText, InputMethodManager.SHOW_IMPLICIT);
+                            android.view.inputmethod.InputMethodManager imm = (android.view.inputmethod.InputMethodManager) context.getSystemService(Context.INPUT_METHOD_SERVICE);
+                            if (imm != null) imm.showSoftInput(currentImportExportEditText, android.view.inputmethod.InputMethodManager.SHOW_IMPLICIT);
                         }
                     }, 100);
                 }
@@ -495,7 +525,7 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
         fileButtonsContainer.setOrientation(LinearLayout.HORIZONTAL);
         LinearLayout.LayoutParams fbParams = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
 
-        final int marginTop = Dim.dp16;
+        int marginTop = (int) android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_DIP, 16f, context.getResources().getDisplayMetrics());
         fbParams.setMargins(0, marginTop, 0, 0);
         fileButtonsContainer.setLayoutParams(fbParams);
         return fileButtonsContainer;
@@ -506,9 +536,9 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
         EditText editText = new EditText(context);
         editText.setText(existingSettings);
         editText.setAutofillHints((String) null);
-        editText.setInputType(InputType.TYPE_CLASS_TEXT |
-                InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS |
-                InputType.TYPE_TEXT_FLAG_MULTI_LINE);
+        editText.setInputType(android.text.InputType.TYPE_CLASS_TEXT |
+                android.text.InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS |
+                android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE);
         editText.setSingleLine(false);
         editText.setTextSize(14);
         return editText;
@@ -517,10 +547,9 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
     public void exportActivity() {
         try {
             Setting.exportToJson(getActivity());
-            String appName = Utils.getApplicationName();
-            String safeAppName = appName.replaceAll("\\s+", "_");
-            String formatDate = new SimpleDateFormat("yyyy-MM-dd", Locale.US).format(new Date());
-            String fileName = safeAppName + "_Settings_" + formatDate + ".txt";
+
+            String formatDate = new java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US).format(new java.util.Date());
+            String fileName = "Morphe_Settings_" + formatDate + ".txt";
 
             Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT);
             intent.addCategory(Intent.CATEGORY_OPENABLE);
@@ -551,12 +580,10 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
     @Override
     public void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
-        if (requestCode == WRITE_REQUEST_CODE && resultCode == Activity.RESULT_OK && data != null) {
+        if (requestCode == WRITE_REQUEST_CODE && resultCode == android.app.Activity.RESULT_OK && data != null) {
             exportTextToFile(data.getData());
-        } else if (requestCode == READ_REQUEST_CODE && resultCode == Activity.RESULT_OK && data != null) {
+        } else if (requestCode == READ_REQUEST_CODE && resultCode == android.app.Activity.RESULT_OK && data != null) {
             importTextFromFile(data.getData());
-        } else if (requestCode == LogBufferManager.WRITE_LOGS_REQUEST_CODE && resultCode == Activity.RESULT_OK && data != null) {
-            LogBufferManager.saveLogsToUri(getContext(), data.getData());
         }
     }
 
@@ -568,14 +595,16 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
         }
     }
 
-    private void exportTextToFile(Uri uri) {
-        try (OutputStream out = getContext().getContentResolver().openOutputStream(uri, "rwt")) {
+    private void exportTextToFile(android.net.Uri uri) {
+        try {
+            OutputStream out = getContext().getContentResolver().openOutputStream(uri);
             if (out != null) {
                 String textToExport = existingSettings;
                 if (currentImportExportEditText != null) {
                     textToExport = currentImportExportEditText.getText().toString();
                 }
                 out.write(textToExport.getBytes(StandardCharsets.UTF_8));
+                out.close();
 
                 showLocalizedToast("morphe_settings_export_file_success", "Settings exported successfully");
             }
@@ -586,11 +615,13 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
     }
 
     @SuppressWarnings("CharsetObjectCanBeUsed")
-    private void importTextFromFile(Uri uri) {
-        try (InputStream in = getContext().getContentResolver().openInputStream(uri)) {
+    private void importTextFromFile(android.net.Uri uri) {
+        try {
+            InputStream in = getContext().getContentResolver().openInputStream(uri);
             if (in != null) {
                 Scanner scanner = new Scanner(in, StandardCharsets.UTF_8.name()).useDelimiter("\\A");
                 String result = scanner.hasNext() ? scanner.next() : "";
+                in.close();
 
                 if (currentImportExportEditText != null) {
                     currentImportExportEditText.setText(result);
@@ -627,17 +658,17 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        currentUiMode = getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
-        instance = this;
+        currentUiMode = getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK;
+        instance = new WeakReference<>(this);
 
-        configurationListener = new ComponentCallbacks2() {
+        configurationListener = new android.content.ComponentCallbacks2() {
             @SuppressLint("ChromeOsOnConfigurationChanged")
             @Override
-            public void onConfigurationChanged(@NonNull Configuration newConfig) {
-                int newUiMode = newConfig.uiMode & Configuration.UI_MODE_NIGHT_MASK;
+            public void onConfigurationChanged(@NonNull android.content.res.Configuration newConfig) {
+                int newUiMode = newConfig.uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK;
                 if (currentUiMode != -1 && newUiMode != currentUiMode) {
                     currentUiMode = newUiMode;
-                    Utils.setIsDarkModeEnabled(newUiMode == Configuration.UI_MODE_NIGHT_YES);
+                    Utils.setIsDarkModeEnabled(newUiMode == android.content.res.Configuration.UI_MODE_NIGHT_YES);
 
                     Activity activity = getActivity();
                     if (activity != null) {
@@ -677,13 +708,136 @@ public abstract class AbstractPreferenceFragment extends PreferenceFragment {
 
     @Override
     public void onDestroy() {
-        if (instance == this) {
-            instance = null;
+        if (instance.get() == this) {
+            instance = new WeakReference<>(null);
         }
         if (configurationListener != null && getActivity() != null) {
             getActivity().getApplicationContext().unregisterComponentCallbacks(configurationListener);
         }
         getPreferenceManager().getSharedPreferences().unregisterOnSharedPreferenceChangeListener(listener);
         super.onDestroy();
+    }
+
+    /**
+     * Sorts a {@link PreferenceGroup} and all nested subgroups by title or key.
+     * <p>
+     * The sort order is controlled by the {@link Sort} suffix present in the preference key.
+     * Preferences without a key or without a {@link Sort} suffix remain in their original order.
+     * <p>
+     * Sorting is performed using {@link Collator} with the current user locale,
+     * ensuring correct alphabetical ordering for all supported languages
+     * (e.g., Ukrainian "і", German "ß", French accented characters, etc.).
+     *
+     * @param group the {@link PreferenceGroup} to sort
+     */
+    @SuppressWarnings("deprecation")
+    protected static void sortPreferenceGroups(PreferenceGroup group) {
+        Sort groupSort = Sort.fromKey(group.getKey(), Sort.UNSORTED);
+        List<Pair<String, Preference>> preferences = new ArrayList<>();
+
+        // Get cached Collator for locale-aware string comparison.
+        Collator collator = getCollator();
+
+        for (int i = 0, prefCount = group.getPreferenceCount(); i < prefCount; i++) {
+            Preference preference = group.getPreference(i);
+
+            final Sort preferenceSort;
+            if (preference instanceof PreferenceGroup subGroup) {
+                sortPreferenceGroups(subGroup);
+                preferenceSort = groupSort; // Sort value for groups is for it's content, not itself.
+            } else {
+                // Allow individual preferences to set a key sorting.
+                // Used to force a preference to the top or bottom of a group.
+                preferenceSort = Sort.fromKey(preference.getKey(), groupSort);
+            }
+
+            final String sortValue;
+            switch (preferenceSort) {
+                case BY_TITLE:
+                    sortValue = Utils.removePunctuationToLowercase(preference.getTitle());
+                    break;
+                case BY_KEY:
+                    sortValue = preference.getKey();
+                    break;
+                case UNSORTED:
+                    continue; // Keep original sorting.
+                default:
+                    throw new IllegalStateException();
+            }
+
+            preferences.add(new Pair<>(sortValue, preference));
+        }
+
+        // Sort the list using locale-specific collation rules.
+        Collections.sort(preferences, (pair1, pair2)
+                -> collator.compare(pair1.first, pair2.first));
+
+        // Reassign order values to reflect the new sorted sequence
+        int index = 0;
+        for (Pair<String, Preference> pair : preferences) {
+            int order = index++;
+            Preference pref = pair.second;
+
+            // Move any screens, intents, and the one off About preference to the top.
+            if (pref instanceof PreferenceScreen || pref instanceof MorpheAboutPreference
+                    || pref.getIntent() != null) {
+                // Any arbitrary large number.
+                order -= 1000;
+            }
+
+            pref.setOrder(order);
+        }
+    }
+
+    /**
+     * {@link PreferenceScreen} and {@link PreferenceGroup} sorting styles.
+     */
+    private enum Sort {
+        /**
+         * Sort by the localized preference title.
+         */
+        BY_TITLE("_sort_by_title"),
+
+        /**
+         * Sort by the preference keys.
+         */
+        BY_KEY("_sort_by_key"),
+
+        /**
+         * Unspecified sorting.
+         */
+        UNSORTED("_sort_by_unsorted");
+
+        final String keySuffix;
+
+        Sort(String keySuffix) {
+            this.keySuffix = keySuffix;
+        }
+
+        static Sort fromKey(@Nullable String key, Sort defaultSort) {
+            if (key != null) {
+                for (Sort sort : values()) {
+                    if (key.endsWith(sort.keySuffix)) {
+                        return sort;
+                    }
+                }
+            }
+            return defaultSort;
+        }
+    }
+
+    /**
+     * Returns a cached Collator for the current locale, or creates a new one if locale changed.
+     */
+    private static Collator getCollator() {
+        Locale currentLocale = BaseSettings.MORPHE_LANGUAGE.get().getLocale();
+
+        if (cachedCollator == null || !currentLocale.equals(cachedCollatorLocale)) {
+            cachedCollatorLocale = currentLocale;
+            cachedCollator = Collator.getInstance(currentLocale);
+            cachedCollator.setStrength(Collator.SECONDARY); // Case-insensitive, diacritic-insensitive.
+        }
+
+        return cachedCollator;
     }
 }
