@@ -80,25 +80,25 @@ Second \"item\" text"</string>
   <string name="morphe_hide_expandable_card_entry_1">Розширювальні картки під відео показуються</string>
   <string name="morphe_hide_expandable_card_entry_2">Приховано тільки картку товару під відео</string>
   <string name="morphe_hide_expandable_card_entry_3">Приховано тільки картку зведення під відео</string>
-  <string name="morphe_hide_expandable_card_entry_4">Картка товару та підсумку прихована під відео</string>
-  <string name="morphe_hide_expandable_card_entry_5">Розширювані картки приховані під відео</string>
+  <string name="morphe_hide_expandable_card_entry_4">Картка товару та короткий зміст під відео приховані</string>
+  <string name="morphe_hide_expandable_card_entry_5">Картки, що розгортаються, під відео приховані</string>
   <string name="morphe_hide_floating_microphone_button_title">Приховати плаваючу кнопку мікрофона</string>
   <string name="morphe_hide_floating_microphone_button_summary_on">Плаваючу кнопку мікрофона в пошуку приховано</string>
   <string name="morphe_hide_floating_microphone_button_summary_off">Плаваюча кнопка мікрофона в пошуку показується</string>
   <string name="morphe_hide_horizontal_shelves_title">Приховати горизонтальні полиці</string>
-  <string name="morphe_hide_horizontal_shelves_summary_on">"Горизонтальні полиці приховані, зокрема:
+  <string name="morphe_hide_horizontal_shelves_summary_on">"Горизонтальні полиці приховані, такі як:
 
-• Гарячі новини
+• Термінові новини
 • Публікації спільноти, які вам можуть сподобатися
 • Продовжити перегляд
 • Переглянути більше каналів
 • Переглянути більше тем
 • Для вас
 • Останні відео
-• Найдоречніші
+• Найактуальніші
 • Публікації зі Спільноти творця
 • Покупки
-• Дивитися знову"</string>
+• Переглянути ще раз"</string>
   <string name="morphe_hide_horizontal_shelves_summary_off">Горизонтальні полиці показуються</string>
   <string name="morphe_hide_image_shelf_title">Приховати полицю із зображеннями</string>
   <string name="morphe_hide_image_shelf_summary_on">Полицю із зображеннями в результатах пошуку приховано</string>
@@ -302,8 +302,8 @@ Second \"item\" text"</string>
   <string name="morphe_hide_members_shelf_summary_on">Полицю учасників приховано</string>
   <string name="morphe_hide_members_shelf_summary_off">Полиця учасників показується</string>
   <string name="morphe_hide_posts_shelf_title">Приховати полицю з публікаціями</string>
-  <string name="morphe_hide_posts_shelf_summary_on">Полиця з публікаціями прихована</string>
-  <string name="morphe_hide_posts_shelf_summary_off">Полиця з публікаціями показана</string>
+  <string name="morphe_hide_posts_shelf_summary_on">Полиця з публікаціями приховано</string>
+  <string name="morphe_hide_posts_shelf_summary_off">Полиця з публікаціями показано</string>
   <!-- 'Store' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_store_button_title">Приховати кнопку \"Магазин\"</string>
   <string name="morphe_hide_store_button_summary_on">Кнопку \"Магазин\" приховано</string>

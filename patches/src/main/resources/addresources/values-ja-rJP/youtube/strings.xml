@@ -61,9 +61,9 @@ Second \"item\" text"</string>
 • プレーヤーのフライアウト メニューの項目を非表示にできない。
 • ライブラリタブに「アカウントを切り替える」ボタンが表示されない場合がある。"</string>
   <!-- layout.hide.general.hideLayoutComponentsPatch -->
-  <string name="morphe_hide_creator_store_shelf_title">クリエイターのストア欄を非表示</string>
-  <string name="morphe_hide_creator_store_shelf_summary_on">動画プレーヤー下のクリエイターのストア欄は表示されません</string>
-  <string name="morphe_hide_creator_store_shelf_summary_off">動画プレーヤー下のクリエイターのストア欄は表示されます</string>
+  <string name="morphe_hide_creator_store_shelf_title">「\"チャンネル名\" のストア」欄を非表示</string>
+  <string name="morphe_hide_creator_store_shelf_summary_on">動画プレーヤー下の「\"チャンネル名\" のストア」欄は表示されません</string>
+  <string name="morphe_hide_creator_store_shelf_summary_off">動画プレーヤー下の「\"チャンネル名\" のストア」欄は表示されます</string>
   <string name="morphe_hide_album_cards_title">アルバムカードを非表示</string>
   <string name="morphe_hide_album_cards_summary_on">アルバムカードはアーティストの概要欄の下に表示されません</string>
   <string name="morphe_hide_album_cards_summary_off">アルバムカードはアーティストの概要欄の下に表示されます</string>
@@ -76,29 +76,29 @@ Second \"item\" text"</string>
   <string name="morphe_hide_compact_banner_title">コンパクトなバナーを非表示</string>
   <string name="morphe_hide_compact_banner_summary_on">コンパクトなバナーは表示されません</string>
   <string name="morphe_hide_compact_banner_summary_off">コンパクトなバナーは表示されます</string>
-  <string name="morphe_hide_expandable_card_title">展開可能なカードを非表示にする</string>
-  <string name="morphe_hide_expandable_card_entry_1">動画下の展開可能なカードが表示されます</string>
-  <string name="morphe_hide_expandable_card_entry_2">動画下の製品カードのみが非表示になります</string>
-  <string name="morphe_hide_expandable_card_entry_3">動画下の概要カードのみが非表示になります</string>
-  <string name="morphe_hide_expandable_card_entry_4">Product and summary card under videos are hidden</string>
-  <string name="morphe_hide_expandable_card_entry_5">Expandable cards under videos are hidden</string>
+  <string name="morphe_hide_expandable_card_title">動画下の展開可能なカードの表示</string>
+  <string name="morphe_hide_expandable_card_entry_1">展開可能なカードをすべて表示</string>
+  <string name="morphe_hide_expandable_card_entry_2">商品のカードのみ非表示</string>
+  <string name="morphe_hide_expandable_card_entry_3">AI による概要のカードのみ非表示</string>
+  <string name="morphe_hide_expandable_card_entry_4">商品および AI による概要のカードのみ非表示</string>
+  <string name="morphe_hide_expandable_card_entry_5">展開可能なカードをすべて非表示</string>
   <string name="morphe_hide_floating_microphone_button_title">音声入力のフローティング ボタンを非表示</string>
   <string name="morphe_hide_floating_microphone_button_summary_on">検索時の音声入力のフローティング ボタン (マイクアイコン) は表示されません</string>
   <string name="morphe_hide_floating_microphone_button_summary_off">検索時の音声入力のフローティング ボタン (マイクアイコン) は表示されます</string>
   <string name="morphe_hide_horizontal_shelves_title">横スクロール欄を非表示</string>
-  <string name="morphe_hide_horizontal_shelves_summary_on">"Horizontal shelves are hidden, such as:
-
-• Breaking news
-• Community posts you may like
-• Continue watching
-• Explore more channels
-• Explore more topics
-• For You
-• Latest videos
-• Most relevant
-• Posts from Creator's Community
-• Shopping
-• Watch it again"</string>
+  <string name="morphe_hide_horizontal_shelves_summary_on">"横スクロール欄は表示されません
+例:
+• ニュース速報
+• おすすめのコミュニティ投稿
+• 続きを見る
+• 他のチャンネルを探す
+• その他のトピック
+• おすすめ
+• 新着動画
+• 関連が強い
+• \"チャンネル名\" のコミュニティの投稿
+• ショッピング
+• もう一度見る"</string>
   <string name="morphe_hide_horizontal_shelves_summary_off">横スクロール欄は表示されます</string>
   <string name="morphe_hide_image_shelf_title">画像欄を非表示</string>
   <string name="morphe_hide_image_shelf_summary_on">検索結果の画像欄は表示されません</string>
@@ -301,9 +301,9 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_hide_members_shelf_title">メンバー欄を非表示</string>
   <string name="morphe_hide_members_shelf_summary_on">メンバー欄は表示されません</string>
   <string name="morphe_hide_members_shelf_summary_off">メンバー欄は表示されます</string>
-  <string name="morphe_hide_posts_shelf_title">Hide posts shelf</string>
-  <string name="morphe_hide_posts_shelf_summary_on">Posts shelf is hidden</string>
-  <string name="morphe_hide_posts_shelf_summary_off">Posts shelf is shown</string>
+  <string name="morphe_hide_posts_shelf_title">「投稿」欄を非表示</string>
+  <string name="morphe_hide_posts_shelf_summary_on">「投稿」欄は表示されません</string>
+  <string name="morphe_hide_posts_shelf_summary_off">「投稿」欄は表示されます</string>
   <!-- 'Store' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_store_button_title">ストアボタンを非表示</string>
   <string name="morphe_hide_store_button_summary_on">ストアボタンは表示されません</string>
