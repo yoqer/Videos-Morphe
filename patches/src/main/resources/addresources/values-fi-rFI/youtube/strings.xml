@@ -70,9 +70,6 @@ Muutoksia ovat muun muassa:
   <string name="morphe_hide_artist_cards_title">Piilota artistikortit</string>
   <string name="morphe_hide_artist_cards_summary_on">Artistikortit piilotetaan</string>
   <string name="morphe_hide_artist_cards_summary_off">Artistikortit näytetään</string>
-  <string name="morphe_hide_chips_shelf_title">Piilota siruhylly</string>
-  <string name="morphe_hide_chips_shelf_summary_on">Siruhylly piilotetaan</string>
-  <string name="morphe_hide_chips_shelf_summary_off">Siruhylly näytetään</string>
   <string name="morphe_hide_community_posts_title">Piilota yhteisöpostaukset</string>
   <string name="morphe_hide_community_posts_summary_on">Yhteisöpostaukset piilotetaan</string>
   <string name="morphe_hide_community_posts_summary_off">Yhteisöpostaukset näytetään</string>
@@ -80,27 +77,32 @@ Muutoksia ovat muun muassa:
   <string name="morphe_hide_compact_banner_summary_on">Kompaktit bannerit piilotetaan</string>
   <string name="morphe_hide_compact_banner_summary_off">Kompaktit bannerit näytetään</string>
   <string name="morphe_hide_expandable_card_title">Piilota laajennettava kortti</string>
-  <string name="morphe_hide_expandable_card_summary_on">Laajennettava kortti videoiden alla piilotetaan</string>
-  <string name="morphe_hide_expandable_card_summary_off">Laajennettava kortti näytetään videoiden alla</string>
+  <string name="morphe_hide_expandable_card_entry_1">Laajennettava kortti näytetään videoiden alla</string>
+  <string name="morphe_hide_expandable_card_entry_2">Laajennettava kortti videoiden alla piilotetaan</string>
+  <string name="morphe_hide_expandable_card_entry_3">Laajennettava kortti videoiden alla piilotetaan</string>
+  <string name="morphe_hide_expandable_card_entry_4">Tuotekortti ja yhteenvetokortti videoiden alla on piilotettu</string>
+  <string name="morphe_hide_expandable_card_entry_5">Laajennettavat kortit videoiden alla on piilotettu</string>
   <string name="morphe_hide_floating_microphone_button_title">Piilota kelluva mikrofonipainike</string>
   <string name="morphe_hide_floating_microphone_button_summary_on">Kelluva mikrofonipainike piilotetaan haussa</string>
   <string name="morphe_hide_floating_microphone_button_summary_off">Kelluva mikrofonipainike näytetään haussa</string>
   <string name="morphe_hide_horizontal_shelves_title">Piilota vaakasuuntaiset hyllyt</string>
-  <string name="morphe_hide_horizontal_shelves_summary_on">"Vaakahyllyt piilotetaan:
+  <string name="morphe_hide_horizontal_shelves_summary_on">"Vaakatiskit on piilotettu, kuten:
 
-• Uutiset
-• Jatka katselua
-• Tutustu muihin kanaviin
-• Osuvimmat
-• Ostokset
+• Ajankohtaiset uutiset
+• Voit tykkäämisesi yhteisön julkaisut
+• Jatkaisitko katselu
+• Tutustu lisää kanaviin
+• Tutustu lisää aiheisiin
+• Sinulle
+• Uusimmat videot
+• Tärkeimmät
+• Yhteisön julkaisut
+• Ostopalvelut
 • Katso uudelleen"</string>
   <string name="morphe_hide_horizontal_shelves_summary_off">Vaakasuuntaiset hyllyt näytetään</string>
   <string name="morphe_hide_image_shelf_title">Piilota kuvahylly</string>
   <string name="morphe_hide_image_shelf_summary_on">Kuvahylly piilotetaan hakutuloksissa</string>
   <string name="morphe_hide_image_shelf_summary_off">Kuvahylly näytetään hakutuloksissa</string>
-  <string name="morphe_hide_latest_posts_title">Piilota uusimmat postaukset</string>
-  <string name="morphe_hide_latest_posts_summary_on">Uusimmat postaukset piilotetaan</string>
-  <string name="morphe_hide_latest_posts_summary_off">Uusimmat postaukset näytetään</string>
   <!-- 'Latest videos' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears in the Home feed for refreshing the feed. -->
   <string name="morphe_hide_latest_videos_button_title">Piilota \"Uusimmat videot\" -nappi</string>
@@ -299,6 +301,9 @@ YouTube Doodlen näyttäminen saattaa estää mukautettujen otsikoiden näyttäm
   <string name="morphe_hide_members_shelf_title">Piilota jäsenet-hylly</string>
   <string name="morphe_hide_members_shelf_summary_on">Jäsenet-hylly piilotetaan</string>
   <string name="morphe_hide_members_shelf_summary_off">Jäsenet-hylly näytetään</string>
+  <string name="morphe_hide_posts_shelf_title">Piilota julkaisujen tiski</string>
+  <string name="morphe_hide_posts_shelf_summary_on">Julkaisujen tiski on piilotettu</string>
+  <string name="morphe_hide_posts_shelf_summary_off">Julkaisujen tiski on näytettävä</string>
   <!-- 'Store' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_store_button_title">Piilota Kauppa-painike</string>
   <string name="morphe_hide_store_button_summary_on">Kauppa-painike piilotetaan</string>
@@ -790,11 +795,17 @@ Pidä painettuna avataksesi YouTube-asetukset"</string>
 Pidä painettuna avataksesi Morphen asetukset"</string>
   <!-- layout.hide.player.flyoutmenupanel.hidePlayerFlyoutMenuPatch -->
   <string name="morphe_hide_player_flyout_title">Ponnahdusvalikko</string>
-  <string name="morphe_hide_player_flyout_summary">Piilota tai näytä soittimen ponnahdusvalikon kohteita</string>
+  <string name="morphe_hide_player_flyout_summary">Piilota tai näytä soitinvalikon komponentit</string>
   <!-- 'Captions' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_captions_title">Piilota Tekstitykset</string>
   <string name="morphe_hide_player_flyout_captions_summary_on">Tekstitysvalikko piilotetaan</string>
   <string name="morphe_hide_player_flyout_captions_summary_off">Tekstitysvalikko näytetään</string>
+  <string name="morphe_hide_player_flyout_captions_footer_title">Piilota Tekstitykset -alapalkki</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_on">Tekstitysvalikko piilotetaan</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_off">Tekstitysvalikko näytetään</string>
+  <string name="morphe_hide_player_flyout_captions_header_title">Piilota Tekstitykset -otsikko</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_on">Tekstitysvalikon otsikko piilotetaan</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_off">Tekstitysvalikon otsikko näytetään</string>
   <!-- 'Additional settings / More' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_additional_settings_title">Piilota Lisäasetukset / Lisää</string>
   <string name="morphe_hide_player_flyout_additional_settings_summary_on">Lisäasetukset / Lisää -valikko piilotetaan</string>
@@ -840,17 +851,23 @@ Pidä painettuna avataksesi Morphen asetukset"</string>
   <string name="morphe_hide_player_flyout_audio_track_not_available">"Ääniraitavalikko on piilotettu
 
 Jos haluat näyttää ääniraitavalikon, vaihda \"Naamioi videovirrat\" -asetukseksi \"Android Reel\" tai \"TV\""</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_title">Piilota Ääniraita</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_on">Ääniraitavalikko piilotetaan</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_off">Ääniraitavalikko näytetään</string>
   <!-- 'Watch in VR' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_watch_in_vr_title">Piilota Katso VR-tilassa</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_on">Katso VR-tilassa -valikko piilotetaan</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_off">Katso VR-tilassa -valikko näytetään</string>
   <!-- 'Quality' should be translated using the same localized wording YouTube displays for the menu item. -->
-  <string name="morphe_hide_player_flyout_video_quality_title">Piilota videolaatuvalikko</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_on">Videolaatuvalikko piilotetaan</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_off">Videolaatuvalikko näytetään</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_title">Piilota videolaatuvalikon alatunniste</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_on">Videolaatuvalikon alatunniste piilotetaan</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_off">Videolaatuvalikon alatunniste näytetään</string>
+  <string name="morphe_hide_player_flyout_quality_title">Piilota Laatu</string>
+  <string name="morphe_hide_player_flyout_quality_summary_on">Videolaatuvalikko piilotetaan</string>
+  <string name="morphe_hide_player_flyout_quality_summary_off">Videolaatuvalikko näytetään</string>
+  <string name="morphe_hide_player_flyout_quality_footer_title">Piilota videolaatuvalikon alatunniste</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_on">Videolaatuvalikon alatunniste piilotetaan</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_off">Videolaatuvalikon alatunniste näytetään</string>
+  <string name="morphe_hide_player_flyout_quality_header_title">Piilota Laatu otsikko</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_on">Videolaatuvalikon alatunniste piilotetaan</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_off">Videolaatuvalikon alatunniste näytetään</string>
   <!-- layout.hide.autoplaypreview.hideAutoplayPreviewPatch -->
   <string name="morphe_hide_autoplay_preview_title">Piilota automaattinen esikatselu</string>
   <string name="morphe_hide_autoplay_preview_summary_on">Automaattinen esikatselu piilotetaan</string>

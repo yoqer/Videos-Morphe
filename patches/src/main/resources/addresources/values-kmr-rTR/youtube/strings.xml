@@ -72,38 +72,39 @@ Guherînan têne xistine:
   <string name="morphe_hide_artist_cards_title">Kartên hunermend hidin</string>
   <string name="morphe_hide_artist_cards_summary_on">Kartên hunermend hidin</string>
   <string name="morphe_hide_artist_cards_summary_off">Kartên hunermend nîşandin</string>
-  <string name="morphe_hide_chips_shelf_title">Şelfa chips bidin veqêşînin</string>
-  <string name="morphe_hide_chips_shelf_summary_on">Şelfa chips ê hidin</string>
-  <string name="morphe_hide_chips_shelf_summary_off">Şelfa chips nîşandin</string>
   <string name="morphe_hide_community_posts_title">Postanên civakî hidin</string>
   <string name="morphe_hide_community_posts_summary_on">Postanên civakî hidin</string>
   <string name="morphe_hide_community_posts_summary_off">Postanên civakî nîşandin</string>
   <string name="morphe_hide_compact_banner_title">Bannereyên kompakt hidin</string>
   <string name="morphe_hide_compact_banner_summary_on">Bannereyên kompakt hidin</string>
   <string name="morphe_hide_compact_banner_summary_off">Bannereyên kompakt nîşandin</string>
-  <string name="morphe_hide_expandable_card_title">Karta vezirkirî bidin veqêşînin</string>
-  <string name="morphe_hide_expandable_card_summary_on">Karta vezirkirî di binê vîdyoyan de hidin</string>
-  <string name="morphe_hide_expandable_card_summary_off">Karta vezirkirî di binê vîdyoyan de nîşandin</string>
+  <string name="morphe_hide_expandable_card_title">Kartên berfireh veşêre</string>
+  <string name="morphe_hide_expandable_card_entry_1">Kartên berfireh di bin vîdyoyên de nîşandin</string>
+  <string name="morphe_hide_expandable_card_entry_2">Tenê karta hilberê di bin vîdyoyên de veşêre</string>
+  <string name="morphe_hide_expandable_card_entry_3">Tenê karta xûlîsê di bin vîdyoyên de veşêre</string>
+  <string name="morphe_hide_expandable_card_entry_4">Kart û xebatanê di bin vîdyoyên de veşartin</string>
+  <string name="morphe_hide_expandable_card_entry_5">Kertan tê xebat û vîdyoyên veşartin</string>
   <string name="morphe_hide_floating_microphone_button_title">Bicikên dirêj ên mikrifonê bidin veqêşînin</string>
   <string name="morphe_hide_floating_microphone_button_summary_on">Bicikên dirêj ên mikrifonê di lêgerînê de ê hidin</string>
   <string name="morphe_hide_floating_microphone_button_summary_off">Bicikên dirêj ên mikrifonê di lêgerînê de nîşandin</string>
   <string name="morphe_hide_horizontal_shelves_title">Şelfeyên qereziya nîşandinê hidin</string>
-  <string name="morphe_hide_horizontal_shelves_summary_on">"Şermên zengîn neyên veşartin,
+  <string name="morphe_hide_horizontal_shelves_summary_on">"Şelfey horizontal veşartin, mîna:
 
-• Nûçeyên darvekirî
-• Hûn temaşe dikin
-• Kanalan dinore
-• Bo we
-• Ha bes tê
-• Bazigarî
-• Vê vegere"</string>
+• Nûçeyên tund
+• posta civakê ku hûn jê hezdar in
+• li dar vezîne binavê wî
+• Kanala din biguhezîne
+• Topîkên din biguhezîne
+• Ji bo we
+• Vîdyoyên nû
+• Çêtirîn
+• posta Civata Afurînerê
+• Bazaran
+• serdestiya dinê bibîne"</string>
   <string name="morphe_hide_horizontal_shelves_summary_off">Şelfeyên qereziya nîşandinê nîşandin</string>
   <string name="morphe_hide_image_shelf_title">Şelfa wênekê bidin veqêşînin</string>
   <string name="morphe_hide_image_shelf_summary_on">Sernaketin lêgerînê veşartin</string>
   <string name="morphe_hide_image_shelf_summary_off">Sernaketin lêgerînê nîşandin</string>
-  <string name="morphe_hide_latest_posts_title">Postên nû rasterast veşêrin</string>
-  <string name="morphe_hide_latest_posts_summary_on">Postên nû veşartin</string>
-  <string name="morphe_hide_latest_posts_summary_off">Postên nû nîşandin</string>
   <!-- 'Latest videos' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears in the Home feed for refreshing the feed. -->
   <string name="morphe_hide_latest_videos_button_title">\'Vîdyoîên نوێ\' قایپە</string>
@@ -300,6 +301,9 @@ Guherînan têne xistine:
   <string name="morphe_hide_members_shelf_title">Şerfa endam veşêrin</string>
   <string name="morphe_hide_members_shelf_summary_on">Şerfa endam veşartin</string>
   <string name="morphe_hide_members_shelf_summary_off">Şerfa endam nîşandin</string>
+  <string name="morphe_hide_posts_shelf_title">Şelfa posta veşêre</string>
+  <string name="morphe_hide_posts_shelf_summary_on">Şelfa posta veşartin</string>
+  <string name="morphe_hide_posts_shelf_summary_off">Şelfa posta nîşan darde</string>
   <!-- 'Store' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_store_button_title">Bişîniya butona \'Store\' veşêrin</string>
   <string name="morphe_hide_store_button_summary_on">Butona \'Store\' veşartin e.</string>
@@ -783,11 +787,17 @@ Ji bo vekirina sazkariya YouTube-yê bigihîzîne û paqij bike"</string>
 Ji bo vekirina sazkariya Morphe bigihîzîne û paqij bike"</string>
   <!-- layout.hide.player.flyoutmenupanel.hidePlayerFlyoutMenuPatch -->
   <string name="morphe_hide_player_flyout_title">Menûya vexwarinê</string>
-  <string name="morphe_hide_player_flyout_summary">Nîşanê itemên menûya vexwarinê peyda bike an veşêre.</string>
+  <string name="morphe_hide_player_flyout_summary">Komponenên menûya derve ya lêxistinê veşêre an nîşan bide</string>
   <!-- 'Captions' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_captions_title">Zimanbigotinên veşêre</string>
   <string name="morphe_hide_player_flyout_captions_summary_on">Menûya zimanbigotinê veşarî ye.</string>
   <string name="morphe_hide_player_flyout_captions_summary_off">Menûya zimanbigotinê nîşarî ye.</string>
+  <string name="morphe_hide_player_flyout_captions_footer_title">Paya Navgotinê veşêre</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_on">Paya menûya Navgotinê veşêye</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_off">Paya menûya Navgotinê tê nîşandan</string>
+  <string name="morphe_hide_player_flyout_captions_header_title">Serpûşeya Navgotinê veşêre</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_on">Serdesta menuya veşartî ye ve têveşîne.</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_off">Serdesta menuya veşartî ye.</string>
   <!-- 'Additional settings / More' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_additional_settings_title">Bişîniya \'Saziyên Zêde / Zêdetir\' veşêrin</string>
   <string name="morphe_hide_player_flyout_additional_settings_summary_on">Menûya \'Saziyên Zêde / Zêdetir\' veşartin e.</string>
@@ -833,17 +843,23 @@ Ji bo vekirina sazkariya Morphe bigihîzîne û paqij bike"</string>
   <string name="morphe_hide_player_flyout_audio_track_not_available">"Menuya rêza dengî veşartin e
 
 Da menuya rêza dengîyê nîşandin, 'Rêzên vîdyoyê spoof bikin' ta 'Android Reel' an 'TV' biguhezine"</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_title">Pêşkêşîya rêzika dengîyê veşêre.</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_on">Rêzika dengî ya menuya veşartî ye.</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_off">Rêzika dengî ya menuya destnîşandinê ye.</string>
   <!-- 'Watch in VR' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_watch_in_vr_title">Di VR-an de temaşe bike veşêre</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_on">Menûya Di VR-an de temaşe bike veşarî ye.</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_off">Menûya Di VR-an de temaşe bike nîşarî ye.</string>
   <!-- 'Quality' should be translated using the same localized wording YouTube displays for the menu item. -->
-  <string name="morphe_hide_player_flyout_video_quality_title">Bişîniya menûya Kvalîteyê veşêrin</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_on">Menûya Kvalîteyê veşartin e.</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_off">Menûya Kvalîteyê vekirin nêşerîn e.</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_title">Bişîniya fotera menûya Kvalîteyê veşêrin</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_on">Fotera menûya Kvalîteyê veşartin e.</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_off">Fotera menûya Kvalîteyê vekirin nêşerîn e.</string>
+  <string name="morphe_hide_player_flyout_quality_title">Xwerêzî kiştiyê.</string>
+  <string name="morphe_hide_player_flyout_quality_summary_on">Menuya xwerêzî ye.</string>
+  <string name="morphe_hide_player_flyout_quality_summary_off">Menuya xwerêzî destnîşandinê ye.</string>
+  <string name="morphe_hide_player_flyout_quality_footer_title">Pêşkêşîya xwerêzî binêvejîre.</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_on">Rêzika xwerêzî ya menuya veşartî ye.</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_off">Rêzika xwerêzî ya menuya destnîşandinê ye.</string>
+  <string name="morphe_hide_player_flyout_quality_header_title">Serdesta xwerêzî binêvejîre.</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_on">Menuya xwerêzî ya serdesta veşartî ye.</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_off">Menuya xwerêzî ya serdesta destnîşandinê ye.</string>
   <!-- layout.hide.autoplaypreview.hideAutoplayPreviewPatch -->
   <string name="morphe_hide_autoplay_preview_title">Pêşdîyê pêşandanê veşêre</string>
   <string name="morphe_hide_autoplay_preview_summary_on">Pêşdîyê pêşandanê veşartî ye</string>

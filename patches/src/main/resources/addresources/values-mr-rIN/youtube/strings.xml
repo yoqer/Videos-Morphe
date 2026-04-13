@@ -70,9 +70,6 @@ Second \"item\" text"</string>
   <string name="morphe_hide_artist_cards_title">कलाकार कार्ड्स लपवा</string>
   <string name="morphe_hide_artist_cards_summary_on">कलाकार कार्ड्स लपविलेले आहेत</string>
   <string name="morphe_hide_artist_cards_summary_off">कलाकार कार्ड्स दर्शविले जातात</string>
-  <string name="morphe_hide_chips_shelf_title">चिप्स शेल्फ लपवा</string>
-  <string name="morphe_hide_chips_shelf_summary_on">चिप्स शेल्फ लपविलेला आहे</string>
-  <string name="morphe_hide_chips_shelf_summary_off">चिप्स शेल्फ दर्शविला जातो</string>
   <string name="morphe_hide_community_posts_title">समुदाय पोस्ट्स लपवा</string>
   <string name="morphe_hide_community_posts_summary_on">समुदाय पोस्ट्स लपविलेले आहेत</string>
   <string name="morphe_hide_community_posts_summary_off">समुदाय पोस्ट्स दर्शविले जातात</string>
@@ -80,28 +77,32 @@ Second \"item\" text"</string>
   <string name="morphe_hide_compact_banner_summary_on">कॉम्पॅक्ट बॅनर लपविलेला आहे</string>
   <string name="morphe_hide_compact_banner_summary_off">कॉम्पॅक्ट बॅनर दर्शविला जातो</string>
   <string name="morphe_hide_expandable_card_title">विस्तारित कार्ड लपवा</string>
-  <string name="morphe_hide_expandable_card_summary_on">व्हिडिओ अंतर्गत विस्तारित कार्ड लपविलेले आहे</string>
-  <string name="morphe_hide_expandable_card_summary_off">व्हिडिओ अंतर्गत विस्तारित कार्ड दर्शविले जाते</string>
+  <string name="morphe_hide_expandable_card_entry_1">व्हिडिओ अंतर्गत विस्तारित कार्ड दर्शविले जातात</string>
+  <string name="morphe_hide_expandable_card_entry_2">व्हिडिओ अंतर्गत फक्त उत्पादन कार्ड लपवले जाते</string>
+  <string name="morphe_hide_expandable_card_entry_3">व्हिडिओ अंतर्गत फक्त सारांश कार्ड लपवले जाते</string>
+  <string name="morphe_hide_expandable_card_entry_4">व्हिडिओ अंतर्गत प्रॉडक्ट आणि सारांश कार्ड लपविलेले आहे</string>
+  <string name="morphe_hide_expandable_card_entry_5">व्हिडिओ अंतर्गत विस्तारणीय कार्ड लपविलेले आहे</string>
   <string name="morphe_hide_floating_microphone_button_title">फ्लोटिंग मायक्रोफोन बटण लपवा</string>
   <string name="morphe_hide_floating_microphone_button_summary_on">सर्चमधील फ्लोटिंग मायक्रोफोन बटण लपविलेले आहे</string>
   <string name="morphe_hide_floating_microphone_button_summary_off">सर्चमधील फ्लोटिंग मायक्रोफोन बटण दर्शविले जाते</string>
   <string name="morphe_hide_horizontal_shelves_title">horizontal शेल्फ लपवा</string>
-  <string name="morphe_hide_horizontal_shelves_summary_on">"horizontal शेल्फ लपलेले आहेत, जसे की:
+  <string name="morphe_hide_horizontal_shelves_summary_on">"क्षैतिज शेल्फ लपविलेले आहेत, जसे की:
 
-• ताज्या बातम्या
-• पाहणे सुरू ठेवा
+• ब्रेकिंग न्यूज
+• तुम्हाला आवडतील अशा कम्युनिटी पोस्ट्स
+• पुढे पहाणे
 • अधिक चॅनेल एक्सप्लोर करा
+• अधिक विषय एक्सप्लोर करा
 • तुमच्यासाठी
-• सर्वाधिक संबंधित
-• खरेदी
-• ते परत पहा"</string>
+• नवीनतम व्हिडिओ
+• सर्वात संबंधित
+• क्रिएटरच्या कम्युनिटीमधील पोस्ट्स
+• शॉपिंग
+• ते पुन्हा पहा"</string>
   <string name="morphe_hide_horizontal_shelves_summary_off">Horizontal शेल्फ दर्शविले जातात</string>
   <string name="morphe_hide_image_shelf_title">इमेज शेल्फ लपवा</string>
   <string name="morphe_hide_image_shelf_summary_on">शोध परिणामांमध्ये प्रतिमा शेल्फ लपविला गेला आहे</string>
   <string name="morphe_hide_image_shelf_summary_off">शोध परिणामांमध्ये प्रतिमा शेल्फ दर्शविला गेला आहे</string>
-  <string name="morphe_hide_latest_posts_title">नवीनतम पोस्ट लपवा</string>
-  <string name="morphe_hide_latest_posts_summary_on">नवीनतम पोस्ट लपविलेले आहेत</string>
-  <string name="morphe_hide_latest_posts_summary_off">नवीनतम पोस्ट दर्शविलेले आहेत</string>
   <!-- 'Latest videos' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears in the Home feed for refreshing the feed. -->
   <string name="morphe_hide_latest_videos_button_title">\'नवीनतम व्हिडिओ\' बटन लपवा</string>
@@ -300,6 +301,9 @@ YouTube डूडल्स दर्शविल्याने कस्टम 
   <string name="morphe_hide_members_shelf_title">सदस्य शेल्फ लपवा</string>
   <string name="morphe_hide_members_shelf_summary_on">सदस्य शेल्फ लपलेला आहे</string>
   <string name="morphe_hide_members_shelf_summary_off">सदस्य शेल्फ दर्शविला जातो</string>
+  <string name="morphe_hide_posts_shelf_title">पोस्ट्स शेल्फ लपवा</string>
+  <string name="morphe_hide_posts_shelf_summary_on">पोस्ट्स शेल्फ लपविलेले आहे</string>
+  <string name="morphe_hide_posts_shelf_summary_off">पोस्ट्स शेल्फ दर्शविला आहे</string>
   <!-- 'Store' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_store_button_title">स्टोअर बटण लपवा</string>
   <string name="morphe_hide_store_button_summary_on">स्टोअर बटण लपविलेले आहे</string>
@@ -792,11 +796,17 @@ YouTube सेटिंग्ज उघडण्यासाठी टॅप क
 Morphe सेटिंग्ज उघडण्यासाठी टॅप करा आणि होल्ड करा"</string>
   <!-- layout.hide.player.flyoutmenupanel.hidePlayerFlyoutMenuPatch -->
   <string name="morphe_hide_player_flyout_title">पॉपआउट मेनू</string>
-  <string name="morphe_hide_player_flyout_summary">प्लेअर पॉपआउट मेनू आयटम लपवा किंवा दाखवा</string>
+  <string name="morphe_hide_player_flyout_summary">प्लेअर फ्लायआउट मेनू घटक लपवा किंवा दर्शवा</string>
   <!-- 'Captions' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_captions_title">सबटायटल्स लपवा</string>
   <string name="morphe_hide_player_flyout_captions_summary_on">सबटायटल्स मेनू लपलेला आहे</string>
   <string name="morphe_hide_player_flyout_captions_summary_off">सबटायटल्स मेनू दिसत आहे</string>
+  <string name="morphe_hide_player_flyout_captions_footer_title">कॅपशन्स फुटर लपवा</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_on">कॅपशन्स मेनू फुटर लपविलेले आहे</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_off">कॅपशन्स मेनू फुटर दर्शविला गेला आहे</string>
+  <string name="morphe_hide_player_flyout_captions_header_title">कॅपशन्स हेडर लपवा</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_on">कप्शन्स मेनू हेडर लपविलेले आहे</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_off">कप्शन्स मेनू हेडर दिसत आहे</string>
   <!-- 'Additional settings / More' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_additional_settings_title">अतिरिक्त सेटिंग्ज / अधिक लपवा</string>
   <string name="morphe_hide_player_flyout_additional_settings_summary_on">अतिरिक्त सेटिंग्ज / अधिक मेनू लपविलेले आहे</string>
@@ -842,17 +852,23 @@ Morphe सेटिंग्ज उघडण्यासाठी टॅप क�
   <string name="morphe_hide_player_flyout_audio_track_not_available">"ऑडिओ ट्रॅक मेनू लपविला गेला आहे.
 
 ऑडिओ ट्रॅक मेनू दर्शविण्यासाठी, 'Spoof व्हिडिओ स्ट्रीम' 'Android Reel' किंवा 'TV' वर बदला."</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_title">ऑडिओ ट्रॅकfooter लपवा</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_on">ऑडिओ ट्रॅक मेनू footer लपविलेले आहे</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_off">ऑडिओ ट्रॅक मेनू footer दिसत आहे</string>
   <!-- 'Watch in VR' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_watch_in_vr_title">VR मध्ये पहा लपवा</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_on">VR मध्ये पहा मेनू लपलेला आहे</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_off">VR मध्ये पहा मेनू दिसत आहे</string>
   <!-- 'Quality' should be translated using the same localized wording YouTube displays for the menu item. -->
-  <string name="morphe_hide_player_flyout_video_quality_title">गुणवत्ता मेनू लपवा</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_on">गुणवत्ता मेनू लपविलेले आहे</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_off">गुणवत्ता मेनू दिसत आहे</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_title">गुणवत्ता मेनू फुटर लपवा</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_on">गुणवत्ता मेनू फुटर लपविलेले आहे</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_off">गुणवत्ता मेनू फुटर दिसत आहे</string>
+  <string name="morphe_hide_player_flyout_quality_title">गुणवत्ता लपवा</string>
+  <string name="morphe_hide_player_flyout_quality_summary_on">गुणवत्ता मेनू लपविलेले आहे</string>
+  <string name="morphe_hide_player_flyout_quality_summary_off">गुणवत्ता मेनू दिसत आहे</string>
+  <string name="morphe_hide_player_flyout_quality_footer_title">गुणवत्ता footer लपवा</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_on">गुणवत्ता मेनू footer लपविलेले आहे</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_off">गुणवत्ता मेनू footer दिसत आहे</string>
+  <string name="morphe_hide_player_flyout_quality_header_title">गुणवत्ता हेडर लपवा</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_on">गुणवत्ता मेनू हेडर लपविलेले आहे</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_off">गुणवत्ता मेनू हेडर दिसत आहे</string>
   <!-- layout.hide.autoplaypreview.hideAutoplayPreviewPatch -->
   <string name="morphe_hide_autoplay_preview_title">ऑटोपले प्रिव्ह्यू लपवा</string>
   <string name="morphe_hide_autoplay_preview_summary_on">ऑटोपले प्रिव्ह्यू लपविलेले आहे</string>

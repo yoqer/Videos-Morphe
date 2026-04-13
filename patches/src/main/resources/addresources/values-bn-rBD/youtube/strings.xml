@@ -70,9 +70,6 @@ Second \"item\" text"</string>
   <string name="morphe_hide_artist_cards_title">আর্টিস্ট কার্ড লুকান</string>
   <string name="morphe_hide_artist_cards_summary_on">আর্টিস্ট কার্ড লুকিয়ে রয়েছে</string>
   <string name="morphe_hide_artist_cards_summary_off">আর্টিস্ট কার্ড প্রদর্শিত হয়েছে</string>
-  <string name="morphe_hide_chips_shelf_title">চিপ শেলপ লুকান</string>
-  <string name="morphe_hide_chips_shelf_summary_on">চিপ শেলপ লুকিয়ে রয়েছে</string>
-  <string name="morphe_hide_chips_shelf_summary_off">চিপ শেলপ প্রদর্শিত হয়েছে</string>
   <string name="morphe_hide_community_posts_title">সম্প্রদায় পোস্ট লুকান</string>
   <string name="morphe_hide_community_posts_summary_on">সম্প্রদায় পোস্ট লুকিয়ে রয়েছে</string>
   <string name="morphe_hide_community_posts_summary_off">সম্প্রদায় পোস্ট প্রদর্শিত হয়েছে</string>
@@ -80,26 +77,32 @@ Second \"item\" text"</string>
   <string name="morphe_hide_compact_banner_summary_on">সংক্ষিপ্ত ব্যানার লুকিয়ে রয়েছে</string>
   <string name="morphe_hide_compact_banner_summary_off">সংক্ষিপ্ত ব্যানার প্রদর্শিত হয়েছে</string>
   <string name="morphe_hide_expandable_card_title">প্রসারিত কার্ড লুকান</string>
-  <string name="morphe_hide_expandable_card_summary_on">ভিডিওর নিচে প্রসারিত কার্ড লুকানো আছে</string>
-  <string name="morphe_hide_expandable_card_summary_off">ভিডিওর নিচে প্রসারিত কার্ড দেখানো আছে</string>
+  <string name="morphe_hide_expandable_card_entry_1">ভিডিওর নিচে প্রসারিত কার্ড দেখানো আছে</string>
+  <string name="morphe_hide_expandable_card_entry_2">ভিডিওর নিচে প্রসারিত কার্ড লুকানো আছে</string>
+  <string name="morphe_hide_expandable_card_entry_3">ভিডিওর নিচে প্রসারিত কার্ড লুকানো আছে</string>
+  <string name="morphe_hide_expandable_card_entry_4">ভিডিওর নিচে প্রসারিত কার্ড লুকানো আছে</string>
+  <string name="morphe_hide_expandable_card_entry_5">ভিডিওর নিচে প্রসারিত কার্ড লুকানো আছে</string>
   <string name="morphe_hide_floating_microphone_button_title">ভাসমান মাইক্রোফোন বোতাম লুকান</string>
   <string name="morphe_hide_floating_microphone_button_summary_on">অনুসন্ধানে ফ্লোটিং মাইক্রোফোন বোতাম লুকানো আছে</string>
   <string name="morphe_hide_floating_microphone_button_summary_off">অনুসন্ধানে ভাসমান মাইক্রোফোন বোতাম দেখানো হয়</string>
   <string name="morphe_hide_horizontal_shelves_title">আনুভূমিক শেলফ লুকান</string>
-  <string name="morphe_hide_horizontal_shelves_summary_on">"অনুভূমিক তাকগুলি লুকানো আছে, যেমন:
+  <string name="morphe_hide_horizontal_shelves_summary_on">"অনুভূমিক শেলফগুলি লুকানো হয়েছে, যেমন:
+
 • ব্রেকিং নিউজ
+• আপনি পছন্দ করতে পারেন এমন কমিউনিটি পোস্ট
 • দেখা চালিয়ে যান
-• আরও চ্যানেল এক্সপ্লোর করুন
-• সবচেয়ে প্রাসঙ্গিক
-• কেনাকাটা
+• আরও চ্যানেল দেখুন
+• আরও বিষয়বস্তু দেখুন
+• আপনার জন্য
+• নতুন ভিডিও
+• সর্বাধিক প্রাসঙ্গিক
+• ক্রিয়েটরের কমিউনিটি থেকে পোস্ট
+• শপিং
 • আবার দেখুন"</string>
   <string name="morphe_hide_horizontal_shelves_summary_off">অনুভূমিক শেলফগুলি দেখানো হয়েছে</string>
   <string name="morphe_hide_image_shelf_title">ছবি শেল্ফ লুকান</string>
   <string name="morphe_hide_image_shelf_summary_on">সার্চ ফলাফলে ছবি শেল্ফ লুকানো আছে</string>
   <string name="morphe_hide_image_shelf_summary_off">সার্চ ফলাফলে ছবি শেল্ফ দেখানো আছে</string>
-  <string name="morphe_hide_latest_posts_title">সর্বশেষ পোস্ট লুকান</string>
-  <string name="morphe_hide_latest_posts_summary_on">সর্বশেষ পোস্ট লুকিয়ে রয়েছে</string>
-  <string name="morphe_hide_latest_posts_summary_off">সর্বশেষ পোস্ট প্রদর্শিত হয়েছে</string>
   <!-- 'Latest videos' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears in the Home feed for refreshing the feed. -->
   <string name="morphe_hide_latest_videos_button_title">লুকান \'সর্বশেষ ভিডিও\' বোতাম</string>
@@ -298,6 +301,9 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_hide_members_shelf_title">সদস্য শেল্ফ লুকান</string>
   <string name="morphe_hide_members_shelf_summary_on">সদস্য শেল্ফ লুকানো আছে</string>
   <string name="morphe_hide_members_shelf_summary_off">সদস্যদের শেল্ফ দেখানো হয়েছে</string>
+  <string name="morphe_hide_posts_shelf_title">পোস্ট শেলপ লুকান</string>
+  <string name="morphe_hide_posts_shelf_summary_on">পোস্ট শেলপ লুকানো হয়েছে</string>
+  <string name="morphe_hide_posts_shelf_summary_off">পোস্ট শেলপ দেখানো হয়েছে</string>
   <!-- 'Store' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_store_button_title">\'স্টোর\' বোতামটি লুকান</string>
   <string name="morphe_hide_store_button_summary_on">শেয়ার করুন বোতাম লুকিয়ে রয়েছে</string>
@@ -790,11 +796,17 @@ YouTube সেটিংস খুলতে ট্যাপ এবং ধরে �
 YouTube সেটিংস খুলতে ট্যাপ এবং ধরে রাখুন"</string>
   <!-- layout.hide.player.flyoutmenupanel.hidePlayerFlyoutMenuPatch -->
   <string name="morphe_hide_player_flyout_title">ফ্লাইআউট মেনু</string>
-  <string name="morphe_hide_player_flyout_summary">ফ্লাইআউট মেনুর আইটেম দেখান বা লুকান</string>
+  <string name="morphe_hide_player_flyout_summary">প্লেয়ার ফ্লাইআউট মেনু কম্পোনেন্ট লুকান বা দেখান</string>
   <!-- 'Captions' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_captions_title">ক্যাপশন লুকান</string>
   <string name="morphe_hide_player_flyout_captions_summary_on">ক্যাপশন মেনু লুকিয়ে রয়েছে</string>
   <string name="morphe_hide_player_flyout_captions_summary_off">ক্যাপশন মেনু প্রদর্শিত হয়েছে</string>
+  <string name="morphe_hide_player_flyout_captions_footer_title">ক্যাপশন ফুটার লুকান</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_on">ক্যাপশন মেনু ফুটার লুকানো আছে</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_off">ক্যাপশন মেনু ফুটার দেখানো হয়েছে</string>
+  <string name="morphe_hide_player_flyout_captions_header_title">ক্যাপশন হেডার লুকান</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_on">ক্যাপশন মেনু লুকানো রয়েছে</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_off">ক্যাপশন মেনু প্রদর্শিত হয়েছে</string>
   <!-- 'Additional settings / More' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_additional_settings_title">আরও সেটিংস দেখুন লুকান</string>
   <string name="morphe_hide_player_flyout_additional_settings_summary_on">আরও সেটিংস দেখুন মেনু লুকিয়ে রয়েছে</string>
@@ -840,17 +852,23 @@ YouTube সেটিংস খুলতে ট্যাপ এবং ধরে �
   <string name="morphe_hide_player_flyout_audio_track_not_available">"ওডিও ট্র্যাক মেন্যু লুকানো আছে
 
 ওডিও ট্র্যাক মেন্যু দেখানোর জন্য, 'স্ক্যাম ভিডিও স্ট্রিম' কে 'এন্ড্রয়েড রিল' বা 'টিভি' এ পরিবর্তন করুন।"</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_title">অডিও ট্র্যাক লুকান</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_on">অডিও ট্র্যাক মেনু লুকানো আছে</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_off">অডিও ট্র্যাক মেনু দেখানো হয়</string>
   <!-- 'Watch in VR' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_watch_in_vr_title">ভিআর-এ ঘড়ি লুকান</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_on">ভিআর মেনুতে দেখুন লুকানো আছে</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_off">ভিআর মেনুতে দেখুন দেখানো হয়েছে</string>
   <!-- 'Quality' should be translated using the same localized wording YouTube displays for the menu item. -->
-  <string name="morphe_hide_player_flyout_video_quality_title">ভিডিও গুণমান মেনু লুকান</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_on">ভিডিও মানের মেনু লুকানো আছে</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_off">ভিডিও মানের মেনু দেখানো হয়েছে</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_title">ভিডিও গুণমান মেনুর ফুটার লুকান</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_on">ভিডিও গুণমান মেনু ফুটার লুকানো আছে</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_off">ভিডিও গুণমান মেনু ফুটার দেখানো হচ্ছে</string>
+  <string name="morphe_hide_player_flyout_quality_title">গুণমান লুকান</string>
+  <string name="morphe_hide_player_flyout_quality_summary_on">ভিডিও মানের মেনু লুকানো আছে</string>
+  <string name="morphe_hide_player_flyout_quality_summary_off">ভিডিও মানের মেনু দেখানো হয়েছে</string>
+  <string name="morphe_hide_player_flyout_quality_footer_title">ভিডিও গুণমান মেনুর ফুটার লুকান</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_on">ভিডিও গুণমান মেনু ফুটার লুকানো আছে</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_off">ভিডিও গুণমান মেনু ফুটার দেখানো হচ্ছে</string>
+  <string name="morphe_hide_player_flyout_quality_header_title">গুণমান লুকান</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_on">ভিডিও গুণমান মেনু ফুটার লুকানো আছে</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_off">ভিডিও গুণমান মেনু ফুটার দেখানো হচ্ছে</string>
   <!-- layout.hide.autoplaypreview.hideAutoplayPreviewPatch -->
   <string name="morphe_hide_autoplay_preview_title">অটোপ্লে প্রিভিউ লুকান</string>
   <string name="morphe_hide_autoplay_preview_summary_on">অটোপ্লে প্রিভিউ লুকানো আছে</string>

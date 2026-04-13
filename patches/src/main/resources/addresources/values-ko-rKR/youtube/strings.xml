@@ -70,9 +70,6 @@ Second \"item\" text"</string>
   <string name="morphe_hide_artist_cards_title">아티스트 카드 숨기기</string>
   <string name="morphe_hide_artist_cards_summary_on">아티스트 카드가 숨겨집니다</string>
   <string name="morphe_hide_artist_cards_summary_off">아티스트 카드가 표시됩니다</string>
-  <string name="morphe_hide_chips_shelf_title">\'다른 주제 더 살펴보기\' 선반 숨기기</string>
-  <string name="morphe_hide_chips_shelf_summary_on">\'다른 주제 더 살펴보기\' 선반이 숨겨집니다</string>
-  <string name="morphe_hide_chips_shelf_summary_off">\'다른 주제 더 살펴보기\' 선반이 표시됩니다</string>
   <string name="morphe_hide_community_posts_title">커뮤니티 게시물 숨기기</string>
   <string name="morphe_hide_community_posts_summary_on">커뮤니티 게시물이 숨겨집니다</string>
   <string name="morphe_hide_community_posts_summary_off">커뮤니티 게시물이 표시됩니다</string>
@@ -80,29 +77,31 @@ Second \"item\" text"</string>
   <string name="morphe_hide_compact_banner_summary_on">소형 배너가 숨겨집니다</string>
   <string name="morphe_hide_compact_banner_summary_off">소형 배너가 표시됩니다</string>
   <string name="morphe_hide_expandable_card_title">펼쳐볼 수 있는 정보 숨기기</string>
-  <string name="morphe_hide_expandable_card_summary_on">썸네일 하단에서 다음 정보들이 숨겨집니다:\n동영상 설명, 챕터, 주요 순간, 스크립트,\n재생목록의 동영상, 이 동영상에 나온 제품, etc.</string>
-  <string name="morphe_hide_expandable_card_summary_off">썸네일 하단에서 다음 정보들이 표시됩니다:\n동영상 설명, 챕터, 주요 순간, 스크립트,\n재생목록의 동영상, 이 동영상에 나온 제품, etc.</string>
+  <string name="morphe_hide_expandable_card_entry_1">동영상 하단에서 펼쳐볼 수 있는 정보가 표시됩니다</string>
+  <string name="morphe_hide_expandable_card_entry_2">동영상 하단에서 제품 정보만 숨겨집니다</string>
+  <string name="morphe_hide_expandable_card_entry_3">동영상 하단에서 요약 정보만 숨겨집니다</string>
+  <string name="morphe_hide_expandable_card_entry_4">동영상 하단에서 제품 및 요약 정보가 숨겨집니다</string>
+  <string name="morphe_hide_expandable_card_entry_5">동영상 하단에서 펼쳐볼 수 있는 정보가 숨겨집니다</string>
   <string name="morphe_hide_floating_microphone_button_title">플로팅 마이크 버튼 숨기기</string>
   <string name="morphe_hide_floating_microphone_button_summary_on">검색 시 오른쪽 하단에서 플로팅 마이크 버튼이 숨겨집니다</string>
   <string name="morphe_hide_floating_microphone_button_summary_off">검색 시 오른쪽 하단에서 플로팅 마이크 버튼이 표시됩니다</string>
   <string name="morphe_hide_horizontal_shelves_title">좌우 슬라이드형 선반 숨기기</string>
   <string name="morphe_hide_horizontal_shelves_summary_on">"다음 선반이 숨겨집니다:
-• 다시 듣기, 다시 시청하기
+• 뉴스 속보
+• 내가 좋아할 만한 커뮤니티 게시물
 • 이어서 시청하기
-• 채널 더보기
-• 이 게임 더보기
-• 주요 뉴스, 뉴스 속보
-• 맞춤 실시간 스트림
+• 채널 더 보기
+• 다른 주제 더 살펴보기
+• 추천
+• 최신 동영상
+• 관련성
+• 크리에이터 커뮤니티 게시물
 • 라이브 쇼핑
-• 보건 정보 출처
-• 관련성, 추천, etc."</string>
-  <string name="morphe_hide_horizontal_shelves_summary_off">다음 선반이 표시됩니다:\n• 다시 듣기, 다시 시청하기\n• 이어서 시청하기\n• 채널 더보기\n• 이 게임 더보기\n• 주요 뉴스, 뉴스 속보\n• 맞춤 실시간 스트림\n• 라이브 쇼핑\n• 보건 정보 출처\n• 관련성, 추천, etc.</string>
+• 다시 시청하기, etc."</string>
+  <string name="morphe_hide_horizontal_shelves_summary_off">다음 선반이 표시됩니다:\n• 뉴스 속보\n• 내가 좋아할 만한 커뮤니티 게시물\n• 이어서 시청하기\n• 채널 더 보기\n• 다른 주제 더 살펴보기\n• 추천\n• 최신 동영상\n• 관련성\n• 크리에이터 커뮤니티 게시물\n• 라이브 쇼핑\n• 다시 시청하기, etc.</string>
   <string name="morphe_hide_image_shelf_title">이미지 선반 숨기기</string>
   <string name="morphe_hide_image_shelf_summary_on">검색 결과에서 이미지 선반이 숨겨집니다</string>
   <string name="morphe_hide_image_shelf_summary_off">검색 결과에서 이미지 선반이 표시됩니다</string>
-  <string name="morphe_hide_latest_posts_title">최신 게시물 숨기기</string>
-  <string name="morphe_hide_latest_posts_summary_on">최신 게시물이 숨겨집니다</string>
-  <string name="morphe_hide_latest_posts_summary_off">최신 게시물이 표시됩니다</string>
   <!-- 'Latest videos' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears in the Home feed for refreshing the feed. -->
   <string name="morphe_hide_latest_videos_button_title">최신 동영상 버튼 숨기기</string>
@@ -301,6 +300,9 @@ YouTube Doodles를 표시하면 사용자 정의 헤더가 표시되지 않을 �
   <string name="morphe_hide_members_shelf_title">멤버십 선반 숨기기</string>
   <string name="morphe_hide_members_shelf_summary_on">멤버십 선반이 숨겨집니다</string>
   <string name="morphe_hide_members_shelf_summary_off">멤버십 선반이 표시됩니다</string>
+  <string name="morphe_hide_posts_shelf_title">게시물 선반 숨기기</string>
+  <string name="morphe_hide_posts_shelf_summary_on">게시물 선반이 숨겨집니다</string>
+  <string name="morphe_hide_posts_shelf_summary_off">게시물 선반이 표시됩니다</string>
   <!-- 'Store' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_store_button_title">스토어 버튼 숨기기</string>
   <string name="morphe_hide_store_button_summary_on">스토어 버튼이 숨겨집니다</string>
@@ -789,11 +791,17 @@ YouTube Doodles를 표시하면 사용자 정의 헤더가 표시되지 않을 �
 길게 탭하면 Morphe 설정이 열립니다"</string>
   <!-- layout.hide.player.flyoutmenupanel.hidePlayerFlyoutMenuPatch -->
   <string name="morphe_hide_player_flyout_title">메뉴 구성요소</string>
-  <string name="morphe_hide_player_flyout_summary">플레이어에서 메뉴 구성요소를 숨기거나 표시할 수 있습니다</string>
+  <string name="morphe_hide_player_flyout_summary">플레이어 메뉴 구성 요소를 숨기거나 표시할 수 있습니다</string>
   <!-- 'Captions' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_captions_title">자막 숨기기</string>
   <string name="morphe_hide_player_flyout_captions_summary_on">자막 메뉴가 숨겨집니다</string>
   <string name="morphe_hide_player_flyout_captions_summary_off">자막 메뉴가 표시됩니다</string>
+  <string name="morphe_hide_player_flyout_captions_footer_title">자막 설정 하단 설명 숨기기</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_on">자막 설정 메뉴에서 하단 설명이 숨겨집니다</string>
+  <string name="morphe_hide_player_flyout_captions_footer_summary_off">자막 설정 메뉴에서 하단 설명이 표시됩니다</string>
+  <string name="morphe_hide_player_flyout_captions_header_title">자막 설정 헤더 숨기기</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_on">자막 설정 메뉴에서 헤더가 숨겨집니다</string>
+  <string name="morphe_hide_player_flyout_captions_header_summary_off">자막 설정 메뉴에서 헤더가 표시됩니다</string>
   <!-- 'Additional settings / More' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_additional_settings_title">추가 설정 / 더보기 숨기기</string>
   <string name="morphe_hide_player_flyout_additional_settings_summary_on">추가 설정 / 더보기 메뉴가 숨겨집니다</string>
@@ -839,17 +847,23 @@ YouTube Doodles를 표시하면 사용자 정의 헤더가 표시되지 않을 �
   <string name="morphe_hide_player_flyout_audio_track_not_available">"오디오 트랙 메뉴가 숨겨집니다
 
 오디오 트랙 메뉴를 표시하려면, '동영상 스트림 속이기'에서 '기본 클라이언트'를 'Android Reel' 또는 'TV'로 변경하세요"</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_title">오디오 트랙 하단 설명 숨기기</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_on">오디오 트랙 메뉴에서 하단 설명이 숨겨집니다</string>
+  <string name="morphe_hide_player_flyout_audio_track_footer_summary_off">오디오 트랙 메뉴에서 하단 설명이 표시됩니다</string>
   <!-- 'Watch in VR' should be translated using the same localized wording YouTube displays for the menu item. -->
   <string name="morphe_hide_player_flyout_watch_in_vr_title">VR로 보기 숨기기</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_on">VR로 보기 메뉴가 숨겨집니다</string>
   <string name="morphe_hide_player_flyout_watch_in_vr_summary_off">VR로 보기 메뉴가 표시됩니다</string>
   <!-- 'Quality' should be translated using the same localized wording YouTube displays for the menu item. -->
-  <string name="morphe_hide_player_flyout_video_quality_title">화질 메뉴 숨기기</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_on">화질 메뉴가 숨겨집니다</string>
-  <string name="morphe_hide_player_flyout_video_quality_summary_off">화질 메뉴가 표시됩니다</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_title">화질 설정 메뉴 하단 설명 숨기기</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_on">화질 설정 메뉴에서 하단 설명이 숨겨집니다</string>
-  <string name="morphe_hide_player_flyout_video_quality_footer_summary_off">화질 설정 메뉴에서 하단 설명이 표시됩니다</string>
+  <string name="morphe_hide_player_flyout_quality_title">화질 숨기기</string>
+  <string name="morphe_hide_player_flyout_quality_summary_on">화질 메뉴가 숨겨집니다</string>
+  <string name="morphe_hide_player_flyout_quality_summary_off">화질 메뉴가 표시됩니다</string>
+  <string name="morphe_hide_player_flyout_quality_footer_title">화질 설정 하단 설명 숨기기</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_on">화질 설정 메뉴에서 하단 설명이 숨겨집니다</string>
+  <string name="morphe_hide_player_flyout_quality_footer_summary_off">화질 설정 메뉴에서 하단 설명이 표시됩니다</string>
+  <string name="morphe_hide_player_flyout_quality_header_title">화질 설정 헤더 숨기기</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_on">화질 설정 메뉴에서 헤더가 숨겨집니다</string>
+  <string name="morphe_hide_player_flyout_quality_header_summary_off">화질 설정 메뉴에서 헤더가 표시됩니다</string>
   <!-- layout.hide.autoplaypreview.hideAutoplayPreviewPatch -->
   <string name="morphe_hide_autoplay_preview_title">자동재생 미리보기 숨기기</string>
   <string name="morphe_hide_autoplay_preview_summary_on">자동재생 미리보기가 숨겨집니다</string>
@@ -910,7 +924,7 @@ YouTube Doodles를 표시하면 사용자 정의 헤더가 표시되지 않을 �
   <string name="morphe_hide_seekbar_thumbnail_title">동영상 썸네일 재생바 숨기기</string>
   <string name="morphe_hide_seekbar_thumbnail_summary_on">동영상 썸네일 재생바가 숨겨집니다</string>
   <string name="morphe_hide_seekbar_thumbnail_summary_off">동영상 썸네일 재생바가 표시됩니다</string>
-  <string name="morphe_fullscreen_large_seekbar_title">전체 화면 두꺼운 재생바 활성하기</string>
+  <string name="morphe_fullscreen_large_seekbar_title">전체 화면 두꺼운 재생바 활성화하기</string>
   <string name="morphe_fullscreen_large_seekbar_summary_on">전체 화면에서 재생바가 두껍습니다</string>
   <string name="morphe_fullscreen_large_seekbar_summary_off">전체 화면에서 재생바가 두껍지 않습니다</string>
   <!-- layout.hide.shorts.hideShortsComponentsResourcePatch -->
